@@ -1,1 +1,1 @@
-= Welcome to the CompetitiveProgramming wiki! =
+Welcome to the CompetitiveProgramming wiki!
